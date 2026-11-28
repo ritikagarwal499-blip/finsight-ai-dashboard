@@ -1,1 +1,0 @@
-# FinSight AI Python package
